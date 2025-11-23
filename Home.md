@@ -1,24 +1,75 @@
-## **Sistema de Gestión de Talleres y Seminarios.** _Versión 1.0_
 
-Username: danielchauxgcampusucceduco) Email: [daniel.chauxg@campusucc.edu.co] ID:
+# Sistema de Gestión de Talleres y Seminarios (SGTS) v1.0
 
-31 de octubre de 2025
+> **Proyecto Académico - Ingeniería de Requisitos**
+> *Universidad Cooperativa de Colombia - Campus Pasto*
 
-Proyecto presentado como requisito para la aprobación del curso **Ingeniería de Requisitos**, del programa de **Ingeniería de Software _Campus Pasto._**
+---
 
-## Objetivo:
+## Información del Autor
+| Campo | Detalle |
+|------|-----|
+| **Estudiante** | Daniel Chaux |
+| **Email** | daniel.chauxg@campusucc.edu.co |
+| **Programa** | Ingeniería de Software |
+| **Curso** | Ingeniería de Requisitos |
+| **Fecha** | 31 de octubre de 2025 |
 
-El **sistema de gestión de talleres y seminarios**, tanto pagos como gratuitos, está diseñado para facilitar la administración integral de eventos académicos, formativos y extracurriculares dentro de una institución educativa; Entre sus funcionalidades principales se incluye la creación y publicación de convocatorias con información detallada del evento (nombre, fecha, modalidad, cupos, requisitos y costo), la inscripción de participantes mediante formularios dinámicos con validación de datos, y la gestión de pagos en línea para eventos arancelados, integrando pasarelas de pago seguras y generando comprobantes automáticos.
+---
 
-## Funciones:
- 
-El sistema actua como registrador de datos de cuenta para que un usuario pueda crear, ingresar y salir de su cuenta personal así como tener acceso libre a la información general sobre los talleres disponibles y proximos a realizarse. Asi como tambn se se permite la correcta edición de algunos datos personales de contacto de uso institucional o una descripción del usuario. Ademas es capaz de manejar una extensa base de datos y responder inmediatamente ante cualquier situación institucional o fallo en general. 
+## Descripción del Proyecto
+El **Sistema de Gestión de Talleres y Seminarios** es una solución web integral diseñada para automatizar y optimizar la administración de eventos académicos, formativos y extracurriculares. 
 
-_**Mirar sección 4**_
+Actualmente, la gestión manual genera ineficiencias y errores. Este sistema digitaliza todo el ciclo de vida del evento: desde la creación y publicación de convocatorias, pasando por la inscripción y pago en línea, hasta el control de asistencia y la emisión automatizada de certificados digitales.
 
-## Conclusión:
+El proyecto sigue los estándares **IEEE 830** para la Especificación de Requisitos de Software (SRS).
 
-El sistema permite diferenciar claramente entre eventos gratuitos y pagos, aplicar filtros por tipo, docente responsable y estado de inscripción. Además, cuenta con módulos para el control de asistencia, emisión de certificados digitales, envío de notificaciones, así como paneles de seguimiento para organizadores, donde puedan visualizar estadísticas de participación, ingresos por evento y retroalimentación de los asistentes. Todo esto debe estar respaldado por una base de datos escalable, autenticación por roles (estudiante, docente, organizador, administrador) y cumplimiento de normativas de protección de datos personales.
+---
+
+## Funcionalidades Principales
+Basado en el alcance del producto definido en el SRS:
+
+* **Gestión de Usuarios:** Registro seguro, verificación de correo electrónico y gestión de perfiles para estudiantes, docentes y externos.
+* **Catálogo de Eventos:** Visualización pública de talleres con filtros por modalidad (Presencial, Virtual, Híbrida), fecha y programa académico.
+* **Inscripciones Inteligentes:** * Manejo de eventos gratuitos y pagos (integración con pasarelas como PSE).
+    * Validación automática de conflictos de horario.
+    * Listas de espera automatizadas con notificación de cupos liberados.
+* **Control de Asistencia:** Interfaz móvil para que los instructores registren asistencia (Presente, Ausente, Tarde) en tiempo real.
+* **Certificación Automática:** Generación de certificados en PDF con código QR y firma digital para participantes que cumplan con el 80% de asistencia.
+* **Evaluación y Reportes:** Sistema de encuestas anónimas y generación de reportes estadísticos exportables (PDF/Excel).
+
+---
+
+## Actores del Sistema
+El sistema está diseñado para tres roles principales:
+
+1.  **Participante:** Usuario final que busca capacitación, se inscribe, asiste y recibe certificados.
+2.  **Instructor:** Profesional encargado de impartir el taller, registrar asistencia y consultar evaluaciones.
+3.  **Administrador:** Gestiona el ciclo de vida de los talleres (aprobación/rechazo), usuarios y configuración global del sistema.
+
+---
+
+## Documentación del Proyecto
+Este repositorio contiene la documentación completa de ingeniería de requisitos:
+
+* **[Especificación de Requisitos de Software (SRS); Documento maestro con 30 Historias de Usuario, diagramas UML y requerimientos no funcionales.
+* **Diagramas:** Modelos de contexto, casos de uso y diagramas de clases.
+
+---
+
+## Estado del Proyecto
+* **Versión:** 1.0 (Fase de Diseño y Requerimientos)
+* **Estado:** Aprobación de SRS
+
+---
+
+### Requisitos No Funcionales Destacados
+* **Rendimiento:** Carga de páginas en < 3 segundos y generación de certificados en < 5 segundos.
+* **Seguridad:** Cumplimiento con la Ley 1581 de 2012 (Habeas Data) y encriptación de datos sensibles.
+* **Disponibilidad:** Diseño orientado a una disponibilidad del 99.5%.
+
+---
+*Este proyecto es un requisito académico para la aprobación del curso de Ingeniería de Requisitos.*
 
 
 
